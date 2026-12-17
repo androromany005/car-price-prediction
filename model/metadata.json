@@ -1,0 +1,73 @@
+{
+  "brands": [
+    "Audi",
+    "Bmw",
+    "Chevrolet",
+    "Datsun",
+    "Fiat",
+    "Ford",
+    "Honda",
+    "Hyundai",
+    "Mahindra",
+    "Maruti",
+    "Mercedes-Benz",
+    "Nissan",
+    "Renault",
+    "Skoda",
+    "Tata",
+    "Toyota",
+    "Volkswagen",
+    "Other"
+  ],
+  "fuels": [
+    "CNG",
+    "Diesel",
+    "Electric",
+    "LPG",
+    "Petrol"
+  ],
+  "seller_types": [
+    "Dealer",
+    "Individual",
+    "Trustmark Dealer"
+  ],
+  "transmissions": [
+    "Automatic",
+    "Manual"
+  ],
+  "owners": [
+    "First Owner",
+    "Fourth & Above Owner",
+    "Second Owner",
+    "Test Drive Car",
+    "Third Owner"
+  ],
+  "min_year": 1992,
+  "max_year": 2020,
+  "min_km_driven": 1000,
+  "max_km_driven": 250000,
+  "reference_year": 2026,
+  "feature_columns": [
+    "brand",
+    "fuel",
+    "seller_type",
+    "transmission",
+    "owner",
+    "km_driven",
+    "car_age",
+    "km_per_year"
+  ],
+  "currency": "INR",
+  "metrics": {
+    "r2": 0.6723,
+    "mae": 118012.89,
+    "rmse": 171226.5
+  },
+  "best_params": {
+    "n_estimators": 350,
+    "min_samples_split": 10,
+    "min_samples_leaf": 2,
+    "max_features": 0.6,
+    "max_depth": 10
+  }
+}
